@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "6741efd2-ef57-1bf8-95c9-9476fd33673f",
+    "Name": "UsrTrafficColorDeleted",
+    "DBEngineType": 2,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1796902720000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

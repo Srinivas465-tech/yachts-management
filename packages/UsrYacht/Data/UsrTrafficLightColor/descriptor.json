@@ -2,7 +2,7 @@
   "Descriptor": {
     "UId": "ca372d7c-fbcc-2dbc-02fc-e928d0d17c1a",
     "Name": "UsrTrafficLightColor",
-    "ModifiedOnUtc": "\/Date(1796901373000)\/",
+    "ModifiedOnUtc": "\/Date(1796902190000)\/",
     "InstallType": 0,
     "Schema": {
       "UId": "4a71de8d-8f04-48db-a9bb-2a4a0d5c504e",
@@ -11,7 +11,7 @@
     "Columns": [
       {
         "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
-        "IsForceUpdate": false,
+        "IsForceUpdate": true,
         "IsKey": false,
         "ColumnName": "Name",
         "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"

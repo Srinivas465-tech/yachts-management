@@ -3,10 +3,15 @@
     "UId": "861e6e32-69dc-4cb6-9b96-edb9f4586ad5",
     "Name": "UsrYacht",
     "Type": 1,
-    "ModifiedOnUtc": "\/Date(1796897704000)\/",
+    "ModifiedOnUtc": "\/Date(1796902542000)\/",
     "Maintainer": "Customer",
     "ProjectPath": "Files/UsrYacht.csproj",
     "DependsOn": [
+      {
+        "UId": "06d9ef10-51d8-122c-8933-9212e84236c9",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtBase"
+      },
       {
         "UId": "3a71e376-9ac3-3049-c62b-9c43b9abe054",
         "PackageVersion": "7.8.0",
