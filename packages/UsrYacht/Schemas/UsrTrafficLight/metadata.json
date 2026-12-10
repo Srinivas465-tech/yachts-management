@@ -21,6 +21,28 @@
 + MetaData.Schema.D29 "null"
 + MetaData.Schema.D30 "null"
 + MetaData.Schema.D31 "null"
++ MetaData.Schema.D2 {
+  "UId": "da5144eb-d13b-5877-af72-389bc8a22171",
+  "A2": "UsrColor",
+  "A3": "5c99ec0f-7014-484d-9dec-53aeaccae773",
+  "A4": "5c99ec0f-7014-484d-9dec-53aeaccae773",
+  "A5": "2ce42021-bd95-4d34-9f67-363a257047af",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "4a71de8d-8f04-48db-a9bb-2a4a0d5c504e",
+  "E6": true,
+  "E20": true,
+  "E17": "UsrColorId",
+  "E18": "UsrColorName"
+}
+~ MetaData.Schema.D2 [
+  "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+  "e80190a5-03b2-4095-90f7-a193a960adee",
+  "ebf6bb93-8aa6-4a01-900d-c6ea67affe21",
+  "9928edec-4272-425a-93bb-48743fee4b04",
+  "3015559e-cbc6-406a-88af-07f7930be832",
+  "3fabd836-6a53-4d8d-9069-6df88d9dae1e",
+  "da5144eb-d13b-5877-af72-389bc8a22171"
+]
 = MetaData.Schema.D20.A2 "UsrTrafficLightEvents"
 + MetaData.Schema.D20.FA1 false
 + MetaData.Schema.D20.FA2 false

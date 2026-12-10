@@ -3,6 +3,7 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Traffic Light" />
+			<Item Name="Columns.UsrColor.Caption" Value="Color" />
 			<Item Name="EventsProcessSchema.Caption" Value="Business process" />
 		</Items>
 	</Group>
