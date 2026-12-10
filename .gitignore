@@ -19,3 +19,6 @@
 # We only keep en-US data
 **/data.??-??.json
 !**/data.en-US.json
+
+# Creatio build output
+packages/*/Assemblies/
