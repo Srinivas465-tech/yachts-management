@@ -1,0 +1,99 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "5f4e6701-e1db-4d92-93d3-b4fd7a5895df",
+      "A2": "UsrYacht_FormPageBusinessRule",
+      "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "861e6e32-69dc-4cb6-9b96-edb9f4586ad5",
+      "B8": "10.2.1168.0",
+      "AD1": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+      "AD2": "ClientUnitSchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "323f97e2-0745-cb9e-5b93-881962419e8d",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "e4bd547b-465c-0d05-5507-310bdd086a67",
+                "BRC1": {
+                  "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleGroupCondition",
+                  "UId": "f920ec5c-fc44-701c-3cde-32ebf4adeaa8",
+                  "BGC1": 2,
+                  "BGC2": [
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "f169ffed-f743-4627-6690-685617a50763",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleSysValueExpression",
+                        "UId": "907f683d-3067-945e-3e7c-03f9203db000",
+                        "BRE1": "Lookup",
+                        "BRE2": "SysValue",
+                        "BSV1": "CurrentUserContact"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                        "UId": "8ebb1644-185c-cede-3b06-37bf7d652664",
+                        "BRE1": "Lookup",
+                        "BRE2": "AttributeValue",
+                        "BRX1": "PDS_UsrManager_74k6iec"
+                      },
+                      "BCO3": 2
+                    },
+                    {
+                      "JI0": "Terrasoft.Core.BusinessRules.Models.Conditions.BusinessRuleCondition",
+                      "UId": "e229f7ca-cb4b-6f07-7d7c-ab1be2910fc5",
+                      "BCO1": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleSysValueExpression",
+                        "UId": "d01a8e75-c63d-7742-a0c1-55e01ffdc48f",
+                        "BRE1": "ObjectList",
+                        "BRE2": "SysValue",
+                        "BSV1": "CurrentUserRoles"
+                      },
+                      "BCO2": {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleValueExpression",
+                        "UId": "fcd4ed7e-6f7f-c382-31bd-31ff6090a520",
+                        "BRE1": "Lookup",
+                        "BRE3": "SysAdminUnit",
+                        "BVE1": "db315bb3-171d-4f90-8019-d42980f5af0f"
+                      },
+                      "BCO3": 11
+                    }
+                  ]
+                },
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionShowElement",
+                    "UId": "48c162a6-b15b-05b2-40cd-be46741d866e",
+                    "BRA4": "TicketPrice"
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "932aaa82-84c7-2609-bf6f-d91e1d1e1638",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "ff7a25b5-8630-83d6-9e37-70fc821e3de1",
+                "BRT1": "PDS_UsrManager_74k6iec"
+              }
+            ],
+            "BR3": "BusinessRule_a9ba218"
+          }
+        ]
+      }
+    }
+  }
+}

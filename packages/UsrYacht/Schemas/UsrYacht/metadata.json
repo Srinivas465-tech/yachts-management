@@ -157,6 +157,14 @@
     "FB5": 5
   }
 }
++ MetaData.Schema.D2 {
+  "UId": "4cbe52e7-c4a6-5af6-b392-4778cd044b18",
+  "A2": "UsrTicketPrice",
+  "A3": "7ce75307-6499-4631-a1d4-efea09ae4bf2",
+  "A4": "7ce75307-6499-4631-a1d4-efea09ae4bf2",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
 ~ MetaData.Schema.D2 [
   "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
   "e80190a5-03b2-4095-90f7-a193a960adee",
@@ -175,7 +183,8 @@
   "d5c8f837-f136-4f0b-cc58-2dcffb51e394",
   "dea061cd-1e20-dbab-e1fe-09716c0e40a0",
   "77d485ac-0fda-1334-96b9-ea35b93890ea",
-  "32cfbd25-789c-5003-0b19-94707ebb5cd8"
+  "32cfbd25-789c-5003-0b19-94707ebb5cd8",
+  "4cbe52e7-c4a6-5af6-b392-4778cd044b18"
 ]
 = MetaData.Schema.D20.A2 "UsrYachtEvents"
 + MetaData.Schema.D20.FA1 false
