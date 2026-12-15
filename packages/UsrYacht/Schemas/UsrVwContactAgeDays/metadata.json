@@ -1,0 +1,130 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "EntitySchemaManager",
+      "UId": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+      "A2": "UsrVwContactAgeDays",
+      "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "861e6e32-69dc-4cb6-9b96-edb9f4586ad5",
+      "B8": "10.2.1168.0",
+      "EG1": {
+        "UId": "14948ad0-e1c7-4996-9183-51927dd009e8",
+        "A2": "UsrEntity_05e266eEventsProcess",
+        "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+        "B1": [],
+        "B2": [],
+        "B3": [],
+        "B8": "10.2.1168.0",
+        "FJ1": [],
+        "IJ3": false,
+        "BK8": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+        "BK15": [],
+        "BK37": {
+          "BL1": "Terrasoft.Core.Process.ProcessSchemaParameter",
+          "UId": "cdd58be7-2dba-4a5e-869b-1ad5d6d7513a",
+          "A2": "NotificationCaption",
+          "A3": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+          "A4": "bb4d6607-026b-4b27-b640-8f5c77c1e89d",
+          "L1": "8b3f29bb-ea14-4ce5-a5c5-293a929b6ba2",
+          "L8": {
+            "GS1": 3,
+            "GS2": "[#[PropertyValue:Caption]#]"
+          }
+        },
+        "BK1": "FFFFFFFF",
+        "BK2": "FFBBBBBB",
+        "BK3": [],
+        "BK5": [],
+        "BK4": [],
+        "BK9": [],
+        "BK10": true,
+        "BK34": "null",
+        "Labels": [],
+        "BK24": [],
+        "JC1": []
+      },
+      "D10": true,
+      "D8": "1b56b061-4e91-4974-9038-df8340e534f2",
+      "D29": "null",
+      "D30": "null",
+      "D31": "null",
+      "D3": "0864b11c-8930-48c1-0ed5-0dc570bc4879",
+      "D2": [
+        {
+          "UId": "49fc66f6-60da-432c-f458-7abc7c82e8d9",
+          "A2": "UsrAgeDays",
+          "A3": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A4": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+          "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+        },
+        {
+          "UId": "ca254a02-8480-98aa-558f-8ad4662b6798",
+          "A2": "UsrName",
+          "A3": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A4": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+          "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+        },
+        {
+          "UId": "c578c90a-b4ef-4f24-1df9-36e72275e343",
+          "A2": "UsrBirthDate",
+          "A3": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A4": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+          "S2": "d21e9ef4-c064-4012-b286-fa1a8171da44"
+        },
+        {
+          "UId": "0864b11c-8930-48c1-0ed5-0dc570bc4879",
+          "A2": "UsrId",
+          "A3": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A4": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+          "S2": "23018567-a13c-4320-8687-fd6f9e3699bd"
+        },
+        {
+          "UId": "6078ac7a-22b8-af89-7838-11d838359452",
+          "A2": "UsrContact",
+          "A3": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A4": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+          "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+          "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+          "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+          "E6": true,
+          "E20": true,
+          "E17": "UsrContactId",
+          "E18": "UsrContactName"
+        }
+      ],
+      "D6": [],
+      "D20": {
+        "A2": "UsrVwContactAgeDaysEvents",
+        "FA1": false,
+        "FA2": false,
+        "FA3": false,
+        "FA4": false,
+        "FA5": false,
+        "FA6": false,
+        "FA7": false,
+        "FA8": false,
+        "FA9": false,
+        "FA10": false,
+        "FA11": false,
+        "FA12": false,
+        "FA16": false,
+        "FA13": false,
+        "FA14": false,
+        "FA15": false,
+        "FA17": false
+      },
+      "D35": {},
+      "D36": {
+        "A3": "5dedf6d2-6c88-45b1-a4fc-0b3ebf784834",
+        "BS1": false
+      }
+    }
+  }
+}

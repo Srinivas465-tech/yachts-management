@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "064d321b-dfab-a00a-b08b-564173972942",
+    "Name": "UsrVwContactAgeDays",
+    "DBEngineType": 2,
+    "InstallType": 1,
+    "ModifiedOnUtc": "\/Date(1796980852000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}
