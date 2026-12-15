@@ -37,8 +37,7 @@
                           "UId": "b3272442-23a5-8a0e-ed5f-3b6253d2ef9e",
                           "BRE1": "Integer",
                           "BRE2": "AttributeValue",
-                          "BRX1": "UsrTicketPrice",
-                          "BRX2": "null"
+                          "BRX1": "UsrTicketPrice"
                         },
                         "BRA3": {
                           "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleFormulaExpression",
@@ -135,7 +134,8 @@
                 "BRT1": "UsrPassengerCount"
               }
             ],
-            "BR3": "BusinessRule_da6cc5c"
+            "BR3": "BusinessRule_da6cc5c",
+            "BR4": false
           }
         ]
       }

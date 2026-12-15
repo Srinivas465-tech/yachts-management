@@ -39,6 +39,24 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 			},
 			{
 				"operation": "insert",
+				"name": "PushMeButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(PushMeButton_caption)#",
+					"color": "outline",
+					"iconPosition": "left-icon",
+					"icon": "copilot-rewrite-friendly-icon",
+					"clicked": {
+						"request": "usr.PushButtonRequest"
+					},
+					"clickMode": "default"
+				},
+				"parentName": "ActionButtonsContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
 				"name": "UsrName",
 				"values": {
 					"layoutConfig": {
@@ -537,7 +555,33 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEM
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,
-		handlers: /**SCHEMA_HANDLERS*/[]/**SCHEMA_HANDLERS*/,
+		handlers: /**SCHEMA_HANDLERS*/[{
+                request: "usr.PushButtonRequest",
+                /* Implementation of the custom query handler. */
+                handler: async (request, next) => {
+                    console.log("Button works...");
+                    Terrasoft.showInformation("My button was pressed.");
+                    var price = await request.$context.PDS_UsrPrice_2czzfzx;
+                    console.log("Price = " + price);
+                    request.$context.PDS_UsrComment_w5koei8 = "comment from JS code!";
+                    /* Call the next handler if it exists and return its result. */
+                    return next?.handle(request);
+                }
+            },{
+                request: "crt.HandleViewModelAttributeChangeRequest",
+                /* The custom implementation of the system query handler. */
+                handler: async (request, next) => {
+                     if (request.attributeName === 'PDS_UsrPrice_2czzfzx' ||                 // if price changed
+                       request.attributeName === 'PDS_UsrPassengerCount_5s44m2g' ) {         // or Passenger count changed
+                        let price = await request.$context.PDS_UsrPrice_2czzfzx;
+                        let passengers = await request.$context.PDS_UsrPassengerCount_5s44m2g;
+                        let ticket_price = price / passengers;
+                        request.$context.PDS_UsrTicketPrice_rqqmfqz = ticket_price;
+                    }
+                    /* Call the next handler if it exists and return its result. */
+                    return next?.handle(request);
+                }
+            }]/**SCHEMA_HANDLERS*/,
 		converters: /**SCHEMA_CONVERTERS*/{}/**SCHEMA_CONVERTERS*/,
 		validators: /**SCHEMA_VALIDATORS*/{}/**SCHEMA_VALIDATORS*/
 	};

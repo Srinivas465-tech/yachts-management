@@ -4,6 +4,7 @@
 		<Items>
 			<Item Name="Caption" Value="Yachts form page" />
 			<Item Name="LocalizableStrings.MultiSelect_kgnikkt_label.Value" Value="Categories" />
+			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value="Push me" />
 			<Item Name="LocalizableStrings.addRecord_63jsrwy_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_8wh5du7_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_phxlezj_caption.Value" Value="Add new" />
