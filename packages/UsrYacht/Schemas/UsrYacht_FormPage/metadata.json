@@ -43,6 +43,48 @@
   "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
   "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
 }
++ MetaData.Schema.B2 {
+  "UId": "d87caaad-84eb-8dd3-6204-25ff76ec1e25",
+  "A2": "LengthCannotBeLess",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "2bbcd876-2c2f-0e56-bc7f-06a433c14923",
+  "A2": "PriceCannotBeLess",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "756fc6f0-7edb-4615-fa7a-e3bff1d49de1",
+  "A2": "CaptainEmail_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "aeb6b44c-5a5b-4f9b-c774-51d0fbd956b2",
+  "A2": "CaptainEmail_label",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "9c5a843a-fa13-1e9a-bd49-ee3bb667d79c",
+  "A2": "Actions_Button_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "365ae686-b12c-dbd1-53b9-592691d51961",
+  "A2": "MenuItem_q5tcri5_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
 = MetaData.Schema.B2.["fd9e5bd2-19ad-68b5-1356-fe7b39d36f28"].A4 "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb"
 = MetaData.Schema.B2.["a77180d7-a9d0-5c7d-a47b-74c0545a1774"].A4 "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb"
 = MetaData.Schema.B2.["a53e6c9a-741a-21de-9293-9d87d6014595"].A4 "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb"
@@ -63,6 +105,12 @@
   "6f993fc8-78ff-a71c-560e-4822759ce9ef",
   "09521f50-f6fa-a643-261a-cb936a5db946",
   "c17ea764-7b21-14be-6eb9-836618a568df",
+  "d87caaad-84eb-8dd3-6204-25ff76ec1e25",
+  "2bbcd876-2c2f-0e56-bc7f-06a433c14923",
+  "756fc6f0-7edb-4615-fa7a-e3bff1d49de1",
+  "aeb6b44c-5a5b-4f9b-c774-51d0fbd956b2",
+  "9c5a843a-fa13-1e9a-bd49-ee3bb667d79c",
+  "365ae686-b12c-dbd1-53b9-592691d51961",
   "fd9e5bd2-19ad-68b5-1356-fe7b39d36f28",
   "a77180d7-a9d0-5c7d-a47b-74c0545a1774",
   "a53e6c9a-741a-21de-9293-9d87d6014595",
