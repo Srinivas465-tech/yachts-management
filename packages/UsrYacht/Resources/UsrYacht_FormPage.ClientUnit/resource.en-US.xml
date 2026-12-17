@@ -7,6 +7,7 @@
 			<Item Name="LocalizableStrings.CaptainEmail_caption.Value" Value="Email address" />
 			<Item Name="LocalizableStrings.CaptainEmail_label.Value" Value="Cap's Email" />
 			<Item Name="LocalizableStrings.LengthCannotBeLess.Value" Value="The yacht length is too low" />
+			<Item Name="LocalizableStrings.MenuItem_YachtService_caption.Value" Value="Yacht Service" />
 			<Item Name="LocalizableStrings.MenuItem_q5tcri5_caption.Value" Value="Yacht Average Ticket Price" />
 			<Item Name="LocalizableStrings.MultiSelect_kgnikkt_label.Value" Value="Categories" />
 			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price is too low" />

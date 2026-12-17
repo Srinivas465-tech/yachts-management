@@ -1,0 +1,31 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "be4a2e96-b4cf-45b7-9de6-f7df2d48c761",
+      "A2": "UsrYachtEvents",
+      "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "8cb090f8-e3f8-4381-38b9-9e6ed2783823",
+          "A2": "ValueIsTooBig",
+          "A3": "be4a2e96-b4cf-45b7-9de6-f7df2d48c761",
+          "A4": "be4a2e96-b4cf-45b7-9de6-f7df2d48c761",
+          "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+        },
+        {
+          "UId": "1be62758-1530-7965-971d-f6e7df34fb6b",
+          "A2": "ValueIsTooLow",
+          "A3": "be4a2e96-b4cf-45b7-9de6-f7df2d48c761",
+          "A4": "be4a2e96-b4cf-45b7-9de6-f7df2d48c761",
+          "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+        }
+      ],
+      "B3": [],
+      "B6": "861e6e32-69dc-4cb6-9b96-edb9f4586ad5",
+      "B8": "10.2.1168.0",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}
