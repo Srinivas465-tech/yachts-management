@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "aa1503c7-2d55-4487-a256-68b2dabd430e",
+    "Name": "UsrAvgMiniPage",
+    "ModifiedOnUtc": "\/Date(1797425116000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Avg Mini Page"
+  }
+}
