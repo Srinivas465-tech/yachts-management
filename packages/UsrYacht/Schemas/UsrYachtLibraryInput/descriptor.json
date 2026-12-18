@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "771955fa-cd47-46f1-bdf8-f2717f2e1f07",
+    "Name": "UsrYachtLibraryInput",
+    "ModifiedOnUtc": "\/Date(1797579162000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacht Library Input"
+  }
+}

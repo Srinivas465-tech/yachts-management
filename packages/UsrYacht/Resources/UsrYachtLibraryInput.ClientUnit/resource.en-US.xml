@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yacht Library Input" />
+			<Item Name="LocalizableStrings.PageTitle_caption.Value" Value="Enter Yacht Details" />
+			<Item Name="LocalizableStrings.SaveButton.Value" Value="Ok" />
+			<Item Name="LocalizableStrings.addRecord_tklpab3_caption.Value" Value="Add new" />
+			<Item Name="Parameters.72387fe9-6cde-e3c0-35ba-7baaf163809c.Caption" Value="Drive Type" />
+			<Item Name="Parameters.c7ce99c9-b9bf-fc16-3e9d-24063ae9f8e2.Caption" Value="passenger Count" />
+		</Items>
+	</Group>
+</Resources>
