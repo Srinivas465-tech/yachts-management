@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "748b942c-f45d-43f1-8ae6-6a66f2d0f1fd",
+    "Name": "UsrService_YachtLibrary",
+    "ModifiedOnUtc": "\/Date(1797578814000)\/",
+    "ManagerName": "ServiceSchemaManager",
+    "Caption": "Yacht Library",
+    "DependsOn": []
+  }
+}

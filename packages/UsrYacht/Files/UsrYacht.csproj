@@ -482,6 +482,11 @@
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
+		<Reference Include="CrtGitIntegrationApp">
+			<HintPath>$(RelativePkgFolderPath)/CrtGitIntegrationApp/$(StandalonePackageAssemblyPath)/CrtGitIntegrationApp.dll</HintPath>
+			<SpecificVersion>False</SpecificVersion>
+			<Private>False</Private>
+		</Reference>
 		<Reference Include="CrtHTMLPageDesigner">
 			<HintPath>$(RelativePkgFolderPath)/CrtHTMLPageDesigner/$(StandalonePackageAssemblyPath)/CrtHTMLPageDesigner.dll</HintPath>
 			<SpecificVersion>False</SpecificVersion>
