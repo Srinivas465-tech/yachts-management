@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "ee67aa3c-92f8-42f6-99f1-1fef96c1f1b3",
+    "Name": "UsrYachtRentalRelatedPage",
+    "ModifiedOnUtc": "\/Date(1797935743000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yacht rental (Page settings)",
+    "DependsOn": []
+  }
+}

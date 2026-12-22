@@ -1,0 +1,35 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "ee67aa3c-92f8-42f6-99f1-1fef96c1f1b3",
+      "A2": "UsrYachtRentalRelatedPage",
+      "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "861e6e32-69dc-4cb6-9b96-edb9f4586ad5",
+      "B8": "10.2.1168.0",
+      "AD1": "3125781c-55fa-4c53-b507-b674ca40f18f",
+      "AD2": "EntitySchemaManager",
+      "AD3": "RelatedPage",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+  "Pages": [
+    {
+      "UId": "57c5c5e3-e688-59ec-8433-7cc75485cf69",
+      "PageSchemaUId": "1493e303-7db0-4021-a9ad-4749f8d5a625",
+      "IsDefault": false,
+      "IsSspDefault": false,
+      "Actions": {
+        "Add": true
+      },
+      "Role": "a29a3ba5-4b0d-de11-9a51-005056c00008",
+      "TypeColumnValue": null
+    }
+  ],
+  "TypeColumnUId": null
+}
+    }
+  }
+}

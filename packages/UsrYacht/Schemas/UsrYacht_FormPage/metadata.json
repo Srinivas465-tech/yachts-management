@@ -92,6 +92,83 @@
   "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
   "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
 }
++ MetaData.Schema.B2 {
+  "UId": "b25aee42-c875-1ed9-eae2-006d4af8dffa",
+  "A2": "GridDetailSearchFilter_442otg3_placeholder",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "33b026ce-4a46-6870-0967-85ec6e1bc0d3",
+  "A2": "GridDetailImportDataBtn_a45kyl5_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "a2ca0c66-ff23-7a98-e67d-7a413cc762ea",
+  "A2": "GridDetailExportDataBtn_yd2hwbn_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "283f8cbf-06de-90ce-0e70-29e3f40ba29e",
+  "A2": "GridDetailSettingsBtn_d32gqcj_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "4b9bfac7-1e9a-ce02-ccba-b1f091f59aaf",
+  "A2": "GridDetailRefreshBtn_hlfrmz4_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "3d69d925-7790-3220-5f3a-5e82ec86d4b4",
+  "A2": "GridDetailAddBtn_7hu14xb_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "12105d9c-0708-9458-944c-09161a598e60",
+  "A2": "ExpansionPanel_3qwttfq_title",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "7c86c75e-5be0-feb0-b4f3-36187488da73",
+  "A2": "TabContainer_z4tin1a_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "5f28c441-e393-bc2c-3e84-cd8643e1bf79",
+  "A2": "LengthTooHigh",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "07c094a1-7595-6840-4564-3f21a781aff8",
+  "A2": "PriceTooHigh",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
++ MetaData.Schema.B2 {
+  "UId": "a7705475-8cfa-4d69-1ee1-6f4bf8bf4f5a",
+  "A2": "Button_mcb723b_caption",
+  "A3": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A4": "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb",
+  "A5": "3c0a132a-8ecd-4c20-a123-473a30939421"
+}
 = MetaData.Schema.B2.["fd9e5bd2-19ad-68b5-1356-fe7b39d36f28"].A4 "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb"
 = MetaData.Schema.B2.["a77180d7-a9d0-5c7d-a47b-74c0545a1774"].A4 "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb"
 = MetaData.Schema.B2.["a53e6c9a-741a-21de-9293-9d87d6014595"].A4 "36c61ac0-a1e2-4a45-a753-7fbc8dfc68eb"
@@ -119,6 +196,17 @@
   "9c5a843a-fa13-1e9a-bd49-ee3bb667d79c",
   "365ae686-b12c-dbd1-53b9-592691d51961",
   "20cccb48-2e9b-8275-8f70-ac5e0fdffcdc",
+  "b25aee42-c875-1ed9-eae2-006d4af8dffa",
+  "33b026ce-4a46-6870-0967-85ec6e1bc0d3",
+  "a2ca0c66-ff23-7a98-e67d-7a413cc762ea",
+  "283f8cbf-06de-90ce-0e70-29e3f40ba29e",
+  "4b9bfac7-1e9a-ce02-ccba-b1f091f59aaf",
+  "3d69d925-7790-3220-5f3a-5e82ec86d4b4",
+  "12105d9c-0708-9458-944c-09161a598e60",
+  "7c86c75e-5be0-feb0-b4f3-36187488da73",
+  "5f28c441-e393-bc2c-3e84-cd8643e1bf79",
+  "07c094a1-7595-6840-4564-3f21a781aff8",
+  "a7705475-8cfa-4d69-1ee1-6f4bf8bf4f5a",
   "fd9e5bd2-19ad-68b5-1356-fe7b39d36f28",
   "a77180d7-a9d0-5c7d-a47b-74c0545a1774",
   "a53e6c9a-741a-21de-9293-9d87d6014595",

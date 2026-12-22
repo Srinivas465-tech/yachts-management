@@ -19,11 +19,6 @@
         "PackageVersion": "0.0.1",
         "Name": "CrtTemplateDesigner",
         "Type": 1
-      },
-      {
-        "UId": "730edd91-7b82-4229-8678-2a6866a769e7",
-        "Name": "UsrMain",
-        "Type": 1
       }
     ]
   }

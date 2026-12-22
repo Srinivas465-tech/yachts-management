@@ -16,6 +16,13 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 			},
 			{
 				"operation": "merge",
+				"name": "GeneralInfoTab",
+				"values": {
+					"iconPosition": "only-text"
+				}
+			},
+			{
+				"operation": "merge",
 				"name": "Feed",
 				"values": {
 					"dataSourceName": "PDS",
@@ -448,6 +455,359 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				"parentName": "GeneralInfoTab",
 				"propertyName": "items",
 				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "TabContainer_z4tin1a",
+				"values": {
+					"type": "crt.TabContainer",
+					"items": [],
+					"caption": "#ResourceString(TabContainer_z4tin1a_caption)#",
+					"iconPosition": "only-text"
+				},
+				"parentName": "Tabs",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "GridContainer_xs7d0pm",
+				"values": {
+					"type": "crt.GridContainer",
+					"items": [],
+					"rows": "minmax(32px, max-content)",
+					"columns": [
+						"minmax(32px, 1fr)",
+						"minmax(32px, 1fr)"
+					],
+					"gap": {
+						"columnGap": "large",
+						"rowGap": 0
+					}
+				},
+				"parentName": "TabContainer_z4tin1a",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "ExpansionPanel_3qwttfq",
+				"values": {
+					"type": "crt.ExpansionPanel",
+					"tools": [],
+					"items": [],
+					"title": "#ResourceString(ExpansionPanel_3qwttfq_title)#",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": false,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"bottom": "small",
+						"left": "none",
+						"right": "none"
+					},
+					"alignItems": "stretch"
+				},
+				"parentName": "TabContainer_z4tin1a",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "GridContainer_8hc4ecy",
+				"values": {
+					"type": "crt.GridContainer",
+					"rows": "minmax(max-content, 24px)",
+					"columns": [
+						"minmax(32px, 1fr)"
+					],
+					"gap": {
+						"columnGap": "large",
+						"rowGap": 0
+					},
+					"styles": {
+						"overflow-x": "hidden"
+					},
+					"items": []
+				},
+				"parentName": "ExpansionPanel_3qwttfq",
+				"propertyName": "tools",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "FlexContainer_bbt34nn",
+				"values": {
+					"type": "crt.FlexContainer",
+					"direction": "row",
+					"gap": "none",
+					"alignItems": "center",
+					"items": [],
+					"layoutConfig": {
+						"colSpan": 1,
+						"column": 1,
+						"row": 1,
+						"rowSpan": 1
+					}
+				},
+				"parentName": "GridContainer_8hc4ecy",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "GridDetailAddBtn_7hu14xb",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(GridDetailAddBtn_7hu14xb_caption)#",
+					"icon": "add-button-icon",
+					"iconPosition": "only-icon",
+					"size": "medium",
+					"clicked": {
+						"request": "crt.CreateRecordRequest",
+						"params": {
+							"entityName": "UsrYachtRental",
+							"defaultValues": [
+								{
+									"attributeName": "UsrYacht",
+									"value": "$Id"
+								}
+							]
+						}
+					}
+				},
+				"parentName": "FlexContainer_bbt34nn",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "GridDetailRefreshBtn_hlfrmz4",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(GridDetailRefreshBtn_hlfrmz4_caption)#",
+					"icon": "reload-icon",
+					"iconPosition": "only-icon",
+					"size": "medium",
+					"clicked": {
+						"request": "crt.LoadDataRequest",
+						"params": {
+							"config": {
+								"loadType": "reload"
+							},
+							"dataSourceName": "GridDetail_mnw7c0eDS"
+						}
+					}
+				},
+				"parentName": "FlexContainer_bbt34nn",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "GridDetailSettingsBtn_d32gqcj",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(GridDetailSettingsBtn_d32gqcj_caption)#",
+					"icon": "actions-button-icon",
+					"iconPosition": "only-icon",
+					"size": "medium",
+					"clickMode": "menu",
+					"menuItems": []
+				},
+				"parentName": "FlexContainer_bbt34nn",
+				"propertyName": "items",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "GridDetailExportDataBtn_yd2hwbn",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(GridDetailExportDataBtn_yd2hwbn_caption)#",
+					"icon": "export-button-icon",
+					"color": "default",
+					"size": "medium",
+					"clicked": {
+						"request": "crt.ExportDataGridToExcelRequest",
+						"params": {
+							"viewName": "GridDetail_mnw7c0e"
+						}
+					}
+				},
+				"parentName": "GridDetailSettingsBtn_d32gqcj",
+				"propertyName": "menuItems",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "GridDetailImportDataBtn_a45kyl5",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(GridDetailImportDataBtn_a45kyl5_caption)#",
+					"icon": "import-button-icon",
+					"color": "default",
+					"size": "medium",
+					"clicked": {
+						"request": "crt.ImportDataRequest",
+						"params": {
+							"entitySchemaName": "UsrYachtRental"
+						}
+					}
+				},
+				"parentName": "GridDetailSettingsBtn_d32gqcj",
+				"propertyName": "menuItems",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "GridDetailSearchFilter_442otg3",
+				"values": {
+					"type": "crt.SearchFilter",
+					"placeholder": "#ResourceString(GridDetailSearchFilter_442otg3_placeholder)#",
+					"iconOnly": true,
+					"_filterOptions": {
+						"expose": [
+							{
+								"attribute": "GridDetailSearchFilter_442otg3_GridDetail_mnw7c0e",
+								"converters": [
+									{
+										"converter": "crt.SearchFilterAttributeConverter",
+										"args": [
+											"GridDetail_mnw7c0e"
+										]
+									}
+								]
+							}
+						],
+						"from": [
+							"GridDetailSearchFilter_442otg3_SearchValue",
+							"GridDetailSearchFilter_442otg3_FilteredColumnsGroups"
+						]
+					}
+				},
+				"parentName": "FlexContainer_bbt34nn",
+				"propertyName": "items",
+				"index": 3
+			},
+			{
+				"operation": "insert",
+				"name": "Button_mcb723b",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(Button_mcb723b_caption)#",
+					"color": "accent",
+					"iconPosition": "only-text",
+					"clicked": {
+						"request": "crt.RunBusinessProcessRequest",
+						"params": {
+							"processName": "UsrAddYachtRentals",
+							"processRunType": "ForTheSelectedPage",
+							"saveAtProcessStart": true,
+							"showNotification": true,
+							"recordIdProcessParameterName": "YachtId"
+						}
+					},
+					"clickMode": "default"
+				},
+				"parentName": "FlexContainer_bbt34nn",
+				"propertyName": "items",
+				"index": 4
+			},
+			{
+				"operation": "insert",
+				"name": "GridContainer_uiogw96",
+				"values": {
+					"type": "crt.GridContainer",
+					"rows": "minmax(max-content, 32px)",
+					"columns": [
+						"minmax(32px, 1fr)",
+						"minmax(32px, 1fr)"
+					],
+					"gap": {
+						"columnGap": "large",
+						"rowGap": 0
+					},
+					"styles": {
+						"overflow-x": "hidden"
+					},
+					"items": []
+				},
+				"parentName": "ExpansionPanel_3qwttfq",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "GridDetail_mnw7c0e",
+				"values": {
+					"type": "crt.DataGrid",
+					"layoutConfig": {
+						"colSpan": 2,
+						"column": 1,
+						"row": 1,
+						"rowSpan": 6
+					},
+					"features": {
+						"rows": {
+							"selection": {
+								"enable": true,
+								"multiple": true
+							}
+						},
+						"editable": {
+							"enable": true,
+							"itemsCreation": false
+						}
+					},
+					"items": "$GridDetail_mnw7c0e",
+					"primaryColumnName": "GridDetail_mnw7c0eDS_Id",
+					"columns": [
+						{
+							"id": "77d3be1a-d469-6b06-30d6-f59611f434a2",
+							"code": "GridDetail_mnw7c0eDS_UsrRentalStart",
+							"caption": "#ResourceString(GridDetail_mnw7c0eDS_UsrRentalStart)#",
+							"dataValueType": 7
+						},
+						{
+							"id": "7956aaea-9f32-1939-d509-49458bcc7651",
+							"code": "GridDetail_mnw7c0eDS_UsrRentalEnd",
+							"caption": "#ResourceString(GridDetail_mnw7c0eDS_UsrRentalEnd)#",
+							"dataValueType": 7
+						},
+						{
+							"id": "7b155a87-5306-60e0-6445-35224be45766",
+							"code": "GridDetail_mnw7c0eDS_UsrCustomer",
+							"caption": "#ResourceString(GridDetail_mnw7c0eDS_UsrCustomer)#",
+							"dataValueType": 10
+						},
+						{
+							"id": "456e4993-8d92-2632-ec79-7cef11635472",
+							"code": "GridDetail_mnw7c0eDS_UsrManager",
+							"caption": "#ResourceString(GridDetail_mnw7c0eDS_UsrManager)#",
+							"dataValueType": 10
+						},
+						{
+							"id": "69a08409-e6f2-ac01-3274-031bc519eb7d",
+							"code": "GridDetail_mnw7c0eDS_UsrTotalPrice",
+							"caption": "#ResourceString(GridDetail_mnw7c0eDS_UsrTotalPrice)#",
+							"dataValueType": 31
+						},
+						{
+							"id": "9135cbdf-1ae4-70a0-578a-64babd829c6e",
+							"code": "GridDetail_mnw7c0eDS_UsrComment",
+							"caption": "#ResourceString(GridDetail_mnw7c0eDS_UsrComment)#",
+							"dataValueType": 27
+						}
+					],
+					"placeholder": false
+				},
+				"parentName": "GridContainer_uiogw96",
+				"propertyName": "items",
+				"index": 0
 			}
 		]/**SCHEMA_VIEW_CONFIG_DIFF*/,
 		viewModelConfigDiff: /**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/[
@@ -473,6 +833,13 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 									"settingCode": "UsrYatchMinAmt",
 									"message": "#ResourceString(PriceCannotBeLess)#"
 								}
+							},
+							"MaxPrice": {
+								"type": "usr.MaxValueValidator",
+								"params": {
+									"maxValue": 100000,
+									"message": "#ResourceString(PriceTooHigh)#"
+								}
 							}
 						}
 					},
@@ -491,6 +858,13 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 								"params": {
 									"settingCode": "UsrYacthMinLength",
 									"message": "#ResourceString(LengthCannotBeLess)#"
+								}
+							},
+							"MaxLength": {
+								"type": "usr.MaxValueValidator",
+								"params": {
+									"maxValue": 5000,
+									"message": "#ResourceString(LengthTooHigh)#"
 								}
 							}
 						}
@@ -526,6 +900,11 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 					"PDS_UsrComment_w5koei8": {
 						"modelConfig": {
 							"path": "PDS.UsrComment"
+						},
+						"validators": {
+							"required": {
+								"type": "crt.Required"
+							}
 						}
 					},
 					"PDS_UsrDriveType_p5x7l4r": {
@@ -608,6 +987,57 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 						"modelConfig": {
 							"path": "PDS.UsrCaptainEmail_x11rhxj"
 						}
+					},
+					"GridDetail_mnw7c0e": {
+						"isCollection": true,
+						"modelConfig": {
+							"path": "GridDetail_mnw7c0eDS",
+							"filterAttributes": [
+								{
+									"name": "GridDetailSearchFilter_442otg3_GridDetail_mnw7c0e",
+									"loadOnChange": true
+								}
+							]
+						},
+						"viewModelConfig": {
+							"attributes": {
+								"GridDetail_mnw7c0eDS_UsrRentalStart": {
+									"modelConfig": {
+										"path": "GridDetail_mnw7c0eDS.UsrRentalStart"
+									}
+								},
+								"GridDetail_mnw7c0eDS_UsrRentalEnd": {
+									"modelConfig": {
+										"path": "GridDetail_mnw7c0eDS.UsrRentalEnd"
+									}
+								},
+								"GridDetail_mnw7c0eDS_UsrCustomer": {
+									"modelConfig": {
+										"path": "GridDetail_mnw7c0eDS.UsrCustomer"
+									}
+								},
+								"GridDetail_mnw7c0eDS_UsrManager": {
+									"modelConfig": {
+										"path": "GridDetail_mnw7c0eDS.UsrManager"
+									}
+								},
+								"GridDetail_mnw7c0eDS_UsrTotalPrice": {
+									"modelConfig": {
+										"path": "GridDetail_mnw7c0eDS.UsrTotalPrice"
+									}
+								},
+								"GridDetail_mnw7c0eDS_UsrComment": {
+									"modelConfig": {
+										"path": "GridDetail_mnw7c0eDS.UsrComment"
+									}
+								},
+								"GridDetail_mnw7c0eDS_Id": {
+									"modelConfig": {
+										"path": "GridDetail_mnw7c0eDS.Id"
+									}
+								}
+							}
+						}
 					}
 				}
 			},
@@ -628,7 +1058,15 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 				"operation": "merge",
 				"path": [],
 				"values": {
-					"primaryDataSourceName": "PDS"
+					"primaryDataSourceName": "PDS",
+					"dependencies": {
+						"GridDetail_mnw7c0eDS": [
+							{
+								"attributePath": "UsrYacht",
+								"relationPath": "PDS.Id"
+							}
+						]
+					}
 				}
 			},
 			{
@@ -653,6 +1091,33 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
 							}
 						},
 						"scope": "page"
+					},
+					"GridDetail_mnw7c0eDS": {
+						"type": "crt.EntityDataSource",
+						"scope": "viewElement",
+						"config": {
+							"entitySchemaName": "UsrYachtRental",
+							"attributes": {
+								"UsrRentalStart": {
+									"path": "UsrRentalStart"
+								},
+								"UsrRentalEnd": {
+									"path": "UsrRentalEnd"
+								},
+								"UsrCustomer": {
+									"path": "UsrCustomer"
+								},
+								"UsrManager": {
+									"path": "UsrManager"
+								},
+								"UsrTotalPrice": {
+									"path": "UsrTotalPrice"
+								},
+								"UsrComment": {
+									"path": "UsrComment"
+								}
+							}
+						}
 					}
 				}
 			}
@@ -677,9 +1142,21 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
                        request.attributeName === 'PDS_UsrPassengerCount_5s44m2g' ) {         // or Passenger count changed
                         let price = await request.$context.PDS_UsrPrice_2czzfzx;
                         let passengers = await request.$context.PDS_UsrPassengerCount_5s44m2g;
-                        let ticket_price = price / passengers;
+                        let ticket_price = passengers > 0 ? price / passengers : 0;
                         request.$context.PDS_UsrTicketPrice_rqqmfqz = ticket_price;
                     }
+
+					if (request.attributeName === 'PDS_UsrPrice_2czzfzx') {
+                          let price = await request.$context.PDS_UsrPrice_2czzfzx;
+                          let setting = await new sdk.SysSettingsService().getByCode("MinPriceToRequireYachtComment");
+                          let minPrice = setting?.value ?? 0;
+                          if (price > minPrice) {
+                              request.$context.enableAttributeValidator('PDS_UsrComment_w5koei8', 'required');
+                          } else {
+                              request.$context.disableAttributeValidator('PDS_UsrComment_w5koei8', 'required');
+                          }
+                      }
+
                     /* Call the next handler if it exists and return its result. */
                     return next?.handle(request);
                 }
@@ -748,7 +1225,27 @@ define("UsrYacht_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_
                     }
                 ],
                 async: true
-            }
+            },
+			"usr.MaxValueValidator": {
+                 validator: function (config) {
+                     return function (control) {
+                         let value = control.value;
+                         if (value === null || value === undefined || value < config.maxValue) {
+                                       return null;
+                         }
+                         return {
+                             "usr.MaxValueValidator": {
+                                 message: config.message
+                             }
+                         };
+                     };
+                 },
+                 params: [
+                     { name: "maxValue" },
+                     { name: "message" }
+                 ],
+                 async: false
+             }
 		}/**SCHEMA_VALIDATORS*/
 	};
 });

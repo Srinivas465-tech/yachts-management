@@ -4,14 +4,25 @@
 		<Items>
 			<Item Name="Caption" Value="Yachts form page" />
 			<Item Name="LocalizableStrings.Actions_Button_caption.Value" Value="Actions" />
+			<Item Name="LocalizableStrings.Button_mcb723b_caption.Value" Value="Add 3 rentals" />
 			<Item Name="LocalizableStrings.CaptainEmail_caption.Value" Value="Email address" />
 			<Item Name="LocalizableStrings.CaptainEmail_label.Value" Value="Cap's Email" />
+			<Item Name="LocalizableStrings.ExpansionPanel_3qwttfq_title.Value" Value="Yacht rentals" />
+			<Item Name="LocalizableStrings.GridDetailAddBtn_7hu14xb_caption.Value" Value="New" />
+			<Item Name="LocalizableStrings.GridDetailExportDataBtn_yd2hwbn_caption.Value" Value="Export to Excel" />
+			<Item Name="LocalizableStrings.GridDetailImportDataBtn_a45kyl5_caption.Value" Value="Data import" />
+			<Item Name="LocalizableStrings.GridDetailRefreshBtn_hlfrmz4_caption.Value" Value="Refresh" />
+			<Item Name="LocalizableStrings.GridDetailSearchFilter_442otg3_placeholder.Value" Value="Search" />
+			<Item Name="LocalizableStrings.GridDetailSettingsBtn_d32gqcj_caption.Value" Value="Actions" />
 			<Item Name="LocalizableStrings.LengthCannotBeLess.Value" Value="The yacht length is too low" />
+			<Item Name="LocalizableStrings.LengthTooHigh.Value" Value="Length must be shorter than 5000" />
 			<Item Name="LocalizableStrings.MenuItem_YachtService_caption.Value" Value="Yacht Service" />
 			<Item Name="LocalizableStrings.MenuItem_q5tcri5_caption.Value" Value="Yacht Average Ticket Price" />
 			<Item Name="LocalizableStrings.MultiSelect_kgnikkt_label.Value" Value="Categories" />
 			<Item Name="LocalizableStrings.PriceCannotBeLess.Value" Value="Price is too low" />
+			<Item Name="LocalizableStrings.PriceTooHigh.Value" Value="Price per day must be lower than 100000" />
 			<Item Name="LocalizableStrings.PushMeButton_caption.Value" Value="Push me" />
+			<Item Name="LocalizableStrings.TabContainer_z4tin1a_caption.Value" Value="Rentals" />
 			<Item Name="LocalizableStrings.addRecord_63jsrwy_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_8wh5du7_caption.Value" Value="Add new" />
 			<Item Name="LocalizableStrings.addRecord_phxlezj_caption.Value" Value="Add new" />

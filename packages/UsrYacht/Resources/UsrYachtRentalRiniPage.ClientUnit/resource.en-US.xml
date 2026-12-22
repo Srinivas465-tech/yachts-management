@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yacht rental mini page" />
+			<Item Name="LocalizableStrings.PageTitle_caption.Value" Value="Yacht rental" />
+			<Item Name="LocalizableStrings.addRecord_0tot8bp_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_0xcsqht_caption.Value" Value="Add new" />
+		</Items>
+	</Group>
+</Resources>
