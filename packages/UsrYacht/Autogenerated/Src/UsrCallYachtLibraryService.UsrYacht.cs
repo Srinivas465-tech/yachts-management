@@ -1,1 +1,0 @@
-﻿/*Process is not valid. Fix invalid elements "Add yacht from yacht service 1" before starting it.*/

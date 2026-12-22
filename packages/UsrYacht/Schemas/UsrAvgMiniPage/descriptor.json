@@ -8,6 +8,7 @@
       "Name": "BaseMiniPageTemplate"
     },
     "ManagerName": "ClientUnitSchemaManager",
-    "Caption": "Avg Mini Page"
+    "Caption": "Avg Mini Page",
+    "DependsOn": []
   }
 }
