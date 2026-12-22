@@ -8,7 +8,6 @@
       "Name": "BaseMiniPageTemplate"
     },
     "ManagerName": "ClientUnitSchemaManager",
-    "Caption": "Yacht Library Input",
-    "DependsOn": []
+    "Caption": "Yacht Library Input"
   }
 }

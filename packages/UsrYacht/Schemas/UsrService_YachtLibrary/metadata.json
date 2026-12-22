@@ -1,0 +1,191 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "ServiceSchemaManager",
+      "UId": "748b942c-f45d-43f1-8ae6-6a66f2d0f1fd",
+      "A2": "UsrService_YachtLibrary",
+      "A5": "3c0a132a-8ecd-4c20-a123-473a30939421",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "861e6e32-69dc-4cb6-9b96-edb9f4586ad5",
+      "B8": "10.2.1168.0",
+      "IQ1": "https://yachts-api.y-todosan.workers.dev",
+      "IQ2": 1,
+      "IQ3": 3,
+      "IQ7": [],
+      "IQ4": [
+        {
+          "UId": "af61c71f-0a47-4c7b-a333-5cf667a9168b",
+          "A2": "UsrReturnYachtCollection",
+          "A3": "748b942c-f45d-43f1-8ae6-6a66f2d0f1fd",
+          "A4": "748b942c-f45d-43f1-8ae6-6a66f2d0f1fd",
+          "IR3": 5000,
+          "IR5": "null",
+          "IR1": {
+            "IW2": 1,
+            "IW1": [
+              {
+                "UId": "cc7b8413-f007-4ff6-b33d-96b6eb9737c6",
+                "A2": "UsrDType",
+                "IU1": "$.driveType",
+                "IU2": "Text",
+                "IU8": "item",
+                "IU4": 1,
+                "IU5": {
+                  "IV1": "Sail",
+                  "IV2": 1
+                },
+                "IU6": []
+              },
+              {
+                "UId": "4cfa70f6-7023-40c7-9ca9-c1923565bb80",
+                "A2": "UsrMPCount",
+                "IU1": "$.minPassengerCount",
+                "IU2": "Integer",
+                "IU8": "item",
+                "IU4": 1,
+                "IU5": {
+                  "IV1": "1",
+                  "IV2": 1
+                },
+                "IU6": []
+              },
+              {
+                "UId": "e1533f82-035b-4f6c-9474-dd75cee7b3d6",
+                "A2": "UsrMPCount1",
+                "IU1": "$.maxPassengerCount",
+                "IU2": "Integer",
+                "IU8": "item",
+                "IU4": 1,
+                "IU5": {
+                  "IV1": "1000",
+                  "IV2": 1
+                },
+                "IU6": []
+              },
+              {
+                "UId": "b7699101-68d3-44bf-b105-c5a7b6d1e954",
+                "A2": "UsrSort",
+                "IU1": "$.sort",
+                "IU2": "Text",
+                "IU8": "item",
+                "IU4": 1,
+                "IU5": {
+                  "IV2": 1
+                },
+                "IU6": []
+              },
+              {
+                "UId": "f63ec17a-8abf-41a7-adb4-28ee47eea7b9",
+                "A2": "UsrOrder",
+                "IU1": "$.order",
+                "IU2": "Text",
+                "IU8": "item",
+                "IU4": 1,
+                "IU5": {
+                  "IV1": "name",
+                  "IV2": 1
+                },
+                "IU6": []
+              }
+            ],
+            "IT2": 2,
+            "IT1": "/yachts"
+          },
+          "IR2": {
+            "IW2": 1,
+            "IW1": [
+              {
+                "UId": "6c369226-fec2-4ba9-a086-fc780d104af5",
+                "A2": "UsrParameter",
+                "IU1": "$",
+                "IU2": "Object",
+                "IU3": true,
+                "IU8": "item",
+                "IU4": 1,
+                "IU5": {
+                  "IV1": "null"
+                },
+                "IU6": [
+                  {
+                    "UId": "67cd4b44-f443-41db-8005-6ad9de853db8",
+                    "A2": "UsrName",
+                    "IU1": "name",
+                    "IU2": "Text",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "ca6a2b1b-27fa-4465-8cb1-2b970ee584b3",
+                    "A2": "UsrDType",
+                    "IU1": "driveType",
+                    "IU2": "Text",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "2c08bf6d-6fb3-4986-b602-cb1ec8312431",
+                    "A2": "UsrLFt",
+                    "IU1": "lengthFt",
+                    "IU2": "Integer",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "e52c1734-7bec-474f-8416-5b0442000397",
+                    "A2": "UsrPCount",
+                    "IU1": "passengerCount",
+                    "IU2": "Integer",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "acc99bc7-696c-4534-bc6d-46bb20a1caed",
+                    "A2": "UsrCCount",
+                    "IU1": "crewCount",
+                    "IU2": "Integer",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  },
+                  {
+                    "UId": "aa5fb48d-9a10-4bf2-b5f5-5e3957590528",
+                    "A2": "UsrPPDay",
+                    "IU1": "pricePerDay",
+                    "IU2": "Integer",
+                    "IU8": "item",
+                    "IU4": 1,
+                    "IU5": {
+                      "IV1": "null"
+                    },
+                    "IU6": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
